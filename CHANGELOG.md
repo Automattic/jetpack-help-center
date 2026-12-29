@@ -19,6 +19,9 @@ This is an alpha version! The changes listed here are not final.
 - Remove the ended "Get Help" label experiment, which made a blocking request on every signed-in page load.
 - Remove the endpoint that streams replies from the support bots.
 
+### Fixed
+- Show apostrophes and ampersands in the site title correctly in the site picker.
+
 ## [0.5.0] - 2026-12-11
 ### Added
 - Add an endpoint that streams replies from the support bots. [#55682]
